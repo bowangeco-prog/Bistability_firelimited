@@ -5,7 +5,7 @@ Longitude: longitude of the plot
 Latitude: latitude of the plot
 Cover: vegetation cover (%)
 Height: vegetation height (cm)
-AGB: aboveground biomass (g/cm2)
+AGB: aboveground biomass (g/m2)
 Precipitation: precipitation at the plot (mm)
 Remaining columns: species columns with lifeform,Values are coded as: 1=species present, 0=species absent
 
